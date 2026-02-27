@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Character Mini-Games</title>
+    <link rel="stylesheet" href="tstyle.css">
+</head>
+<body>
+    <audio id="bgMusic" loop autoplay>
+        <source src="stranger-things-124008.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Mute Button and Score -->
+    <button id="muteButton" onclick="toggleMute()">Mute</button>
+    <div id="scoreBoard">
+        <h3>Score: <span id="score">0</span></h3>
+    </div>
+
+    <!-- Home Screen -->
+    <div id="homeScreen" class="screen">
+        <h1>Welcome to Mini Games World 🎮</h1>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="startGame()">Start</button>
+    </div>
+
+    <!-- Character Screen -->
+    <div id="characterScreen" class="screen hidden">
+        <h2 id="characterName"></h2>
+        <p id="characterDesc"></p>
+        <button onclick="goToGames()">See Mini-Games</button>
+        <button onclick="goBackHome()">Back</button>
+    </div>
+
+    <!-- Games Screen -->
+    <div id="gamesScreen" class="screen hidden">
+        <h2>Choose a Mini-Game!</h2>
+        <div id="gameOptions"></div>
+        <button onclick="goBackCharacter()">Back</button>
+    </div>
+
+    <!-- Play Game Screen -->
+    <div id="playGameScreen" class="screen hidden">
+        <h2 id="gameTitle"></h2>
+        <div id="gameArea"></div>
+        <button onclick="goBackGames()">Back</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
